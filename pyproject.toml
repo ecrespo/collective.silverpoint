@@ -701,3 +701,9 @@ omit = [
 python-file-with-version = "src/collective/silverpoint/__init__.py"
 # PLC-T-09: zest.releaser tags; the tag's workflow publishes by Trusted Publishing.
 release = false
+
+[tool.check-manifest]
+# Kept out of the sdist on purpose ([tool.hatch.build.targets.sdist]).
+ignore = [
+    ".vscode/**",
+]
