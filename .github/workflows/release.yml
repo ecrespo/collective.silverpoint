@@ -24,6 +24,9 @@ jobs:
       - name: Set up uv
         uses: astral-sh/setup-uv@37802adc94f370d6bfd71619e3f0bf239e1f3b78 # v7.6.0
 
+      - name: Compile the catalogs
+        run: uvx --from zest.pocompile==2.0.0 pocompile src
+
       - name: Build
         run: uv build
 

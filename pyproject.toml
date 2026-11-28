@@ -571,6 +571,8 @@ build-backend = "hatchling.build"
 
 [tool.hatch.build]
 strict-naming = true
+# PLC-REQ-009: the compiled catalogs ship, though git ignores them (release.yml builds them).
+artifacts = ["src/collective/silverpoint/locales/**/*.mo"]
 
 [tool.hatch.build.targets.sdist]
 exclude = [
