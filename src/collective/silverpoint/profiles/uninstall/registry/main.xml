@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<registry>
+  <records interface="collective.silverpoint.controlpanels.ISilverpointSettings"
+           prefix="collective.silverpoint"
+           remove="true"
+  />
+</registry>

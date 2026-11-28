@@ -1,0 +1,137 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"POT-Creation-Date: 2026-11-28 09:42+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI +ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0\n"
+"Language-Code: es\n"
+"Language-Name: Español\n"
+"Preferred-Encodings: utf-8 latin1\n"
+"Domain: collective.silverpoint\n"
+
+#: collective/silverpoint/content/chart.py:38
+msgid "A CSV or JSON file. It takes precedence over the text below."
+msgstr "Un archivo CSV o JSON. Tiene prioridad sobre el texto de abajo."
+
+#: collective/silverpoint/profiles/default/types/Chart.xml
+msgid "A silverpoint chart drawn from a table."
+msgstr "Un gráfico silverpoint dibujado a partir de una tabla."
+
+#: collective/silverpoint/browser/forms.py:73
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: collective/silverpoint/content/chart.py:27
+#: collective/silverpoint/profiles/default/types/Chart.xml
+msgid "Chart"
+msgstr "Gráfico"
+
+#: collective/silverpoint/content/chart.py:34
+msgid "Data"
+msgstr "Datos"
+
+#: collective/silverpoint/content/chart.py:85
+msgid "Data table"
+msgstr "Tabla de datos"
+
+#: collective/silverpoint/content/chart.py:60
+msgid "Display"
+msgstr "Presentación"
+
+#: collective/silverpoint/profiles/default/types/Chart.xml
+msgid "Edit"
+msgstr "Editar"
+
+#: collective/silverpoint/content/chart.py:71
+#: collective/silverpoint/controlpanels/__init__.py:14
+msgid "Ground"
+msgstr "Soporte"
+
+#: collective/silverpoint/profiles.zcml:13
+msgid "Installs the Chart type, its views and the silverpoint script."
+msgstr "Instala el tipo Gráfico, sus vistas y el script de silverpoint."
+
+#: collective/silverpoint/content/chart.py:79
+#: collective/silverpoint/controlpanels/__init__.py:22
+msgid "Mode"
+msgstr "Modo"
+
+#: collective/silverpoint/content/chart.py:64
+msgid "Options"
+msgstr "Opciones"
+
+#: collective/silverpoint/content/chart.py:82
+#: collective/silverpoint/controlpanels/__init__.py:25
+msgid "Palette"
+msgstr "Paleta"
+
+#: collective/silverpoint/profiles.zcml:21
+msgid "Removes the Chart type, its settings and its control panel."
+msgstr "Quita el tipo Gráfico, su configuración y su panel de control."
+
+#: collective/silverpoint/content/chart.py:49
+msgid "Role mapping"
+msgstr "Asignación de roles"
+
+#: collective/silverpoint/browser/forms.py:66
+msgid "Save"
+msgstr "Guardar"
+
+#: collective/silverpoint/controlpanels/__init__.py:32
+#: collective/silverpoint/profiles/default/controlpanel.xml
+msgid "Silverpoint charts"
+msgstr "Gráficos silverpoint"
+
+#: collective/silverpoint/content/chart.py:74
+#: collective/silverpoint/controlpanels/__init__.py:17
+msgid "Substrate"
+msgstr "Tono del papel"
+
+#: collective/silverpoint/content/chart.py:42
+msgid "Table as text"
+msgstr "Tabla como texto"
+
+#: collective/silverpoint/content/chart.py:37
+msgid "Table file"
+msgstr "Archivo de la tabla"
+
+#: collective/silverpoint/controlpanels/__init__.py:33
+msgid "The appearance a chart takes when it sets none."
+msgstr "La apariencia que toma un gráfico cuando no fija ninguna."
+
+#: collective/silverpoint/content/chart.py:65
+msgid "The chart's options, as JSON: {\"orientation\": \"rows\"}."
+msgstr "Las opciones del gráfico, en JSON: {\"orientation\": \"rows\"}."
+
+#: collective/silverpoint/content/chart.py:28
+msgid "The silverpoint chart to draw."
+msgstr "El gráfico silverpoint que se dibuja."
+
+#: collective/silverpoint/content/chart.py:43
+msgid "The table pasted as CSV (first line: the column names) or JSON."
+msgstr "La tabla pegada como CSV (primera línea: los nombres de las columnas) o JSON."
+
+#: collective/silverpoint/content/chart.py:86
+msgid "The tabular alternative for assistive technology: hidden, visible or none."
+msgstr "La alternativa en tabla para tecnologías de apoyo: oculta, visible o ninguna."
+
+#: collective/silverpoint/profiles/default/types/Chart.xml
+msgid "View"
+msgstr "Ver"
+
+#: collective/silverpoint/content/chart.py:50
+msgid "Which column feeds each role, as JSON: {\"x\": \"team\", \"value\": \"wins\"}."
+msgstr "Qué columna alimenta cada rol, en JSON: {\"x\": \"team\", \"value\": \"wins\"}."
+
+#: collective/silverpoint/profiles.zcml:13
+msgid "collective.silverpoint: Install"
+msgstr "collective.silverpoint: instalar"
+
+#: collective/silverpoint/profiles.zcml:21
+msgid "collective.silverpoint: Uninstall"
+msgstr "collective.silverpoint: desinstalar"

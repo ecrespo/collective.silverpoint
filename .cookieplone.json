@@ -1,0 +1,9 @@
+{
+    "title": "collective.silverpoint",
+    "description": "silverpoint charts as Plone content: a Chart type with a Classic UI view.",
+    "author": "Ernesto Crespo",
+    "email": "ecrespo@gmail.com",
+    "github_organization": "ecrespo",
+    "python_package_name": "collective.silverpoint",
+    "__template__": "backend_addon"
+}

@@ -1,0 +1,1 @@
+Draw with `silverpoint` 0.11.0.post1 from PyPI (was 0.10.1 from git); declare and test Plone 6.0, 6.1 and 6.2; CI runs the keyboard test in Chromium and fails when no browser is there; tags publish to PyPI by Trusted Publishing. @ecrespo

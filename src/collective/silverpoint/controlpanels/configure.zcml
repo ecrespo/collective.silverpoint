@@ -1,0 +1,12 @@
+<configure
+    xmlns="http://namespaces.zope.org/zope"
+    xmlns:browser="http://namespaces.zope.org/browser"
+    >
+  <browser:page
+      name="silverpoint-controlpanel"
+      for="Products.CMFPlone.interfaces.IPloneSiteRoot"
+      class=".SettingsPanel"
+      permission="cmf.ManagePortal"
+      layer="collective.silverpoint.interfaces.IBrowserLayer"
+      />
+</configure>

@@ -1,0 +1,32 @@
+<configure
+    xmlns="http://namespaces.zope.org/zope"
+    xmlns:genericsetup="http://namespaces.zope.org/genericsetup"
+    i18n_domain="collective.silverpoint"
+    >
+
+  <genericsetup:registerProfile
+      name="default"
+      title="collective.silverpoint: Install"
+      description="Installs the Chart type, its views and the silverpoint script."
+      provides="Products.GenericSetup.interfaces.EXTENSION"
+      directory="profiles/default"
+      />
+
+  <genericsetup:registerProfile
+      name="uninstall"
+      title="collective.silverpoint: Uninstall"
+      description="Removes the Chart type, its settings and its control panel."
+      provides="Products.GenericSetup.interfaces.EXTENSION"
+      directory="profiles/uninstall"
+      />
+
+  <!-- Hide Uninstall Profile-->
+  <utility
+      factory=".setuphandlers.HiddenProfiles"
+      name="collective.silverpoint"
+      />
+
+
+  <include package=".upgrades" />
+
+</configure>
