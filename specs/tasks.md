@@ -12,7 +12,7 @@
 - [x] **PLC-T-06** Control panel; REST serialisation. *PLC-REQ-007, PLC-REQ-008*
 - [x] **PLC-T-07** i18n (en, es). *PLC-REQ-009*
 - [x] **PLC-T-08** Install/uninstall, functional and browser tests. *PLC-REQ-010, PLC-Art. 2, H-5*
-- [ ] **PLC-T-09** README; release `0.1.0` on PyPI by Trusted Publishing. *(README and the release workflow done; the publish is open.)*
+- [x] **PLC-T-09** README; release `0.1.0` on PyPI by Trusted Publishing. *(Published 2026-11-28.)*
 
 ## Open questions
 
@@ -74,8 +74,14 @@ Test-first: `pytest` 37 passed on Plone 6.0.16, 6.1.6 and 6.2.3; `make lint` cle
   carries `.idea/` or `.vscode/`. `news/` holds the 0.1.0 fragments. Templates and profiles formatted
   by zpretty.
 
+### Released 2026-11-28
+
+`0.1.0` is on PyPI (https://pypi.org/project/collective.silverpoint/0.1.0/), published by Trusted
+Publishing from the `0.1.0` tag (`release.yml`, environment `pypi`) with provenance attestations;
+the wheel carries the compiled en/es catalogs. CI on `develop` and the PR to `main` were green (lint,
+Python 3.10–3.13 × Plone 6.0/6.1/6.2, browser, coverage). `main` is back to `0.1.1.dev0`.
+
 ### Open
 
-- PLC-T-09: register the Trusted Publisher on PyPI (project `collective.silverpoint`, workflow
-  `release.yml`, environment `pypi`), then `make release` for `0.1.0`. PLC-OQ-1, PLC-OQ-2 unchanged.
+- PLC-OQ-1, PLC-OQ-2 unchanged.
 

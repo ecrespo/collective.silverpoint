@@ -22,8 +22,13 @@ the four files are its split, unchanged.
 Implemented 2026-11-21: PLC-T-01..-08. 2026-11-28: the pin moved to `silverpoint==0.11.0.post1`
 from PyPI, the suite passes on Plone 6.0.16, 6.1.6 and 6.2.3 (37 tests, Chromium included; PLC-D5
 closed), CI runs the keyboard test with `SP_REQUIRE_CHROMIUM`, and the Trusted Publishing workflow is in
-place. Open: PLC-T-09's publish — register the Trusted Publisher on PyPI, then `make release`. Ledger
-and deviations (PLC-D1..D5) in `specs/tasks.md`.
+place. **0.1.0 released on PyPI 2026-11-28** (PLC-T-09 done). Ledger and deviations (PLC-D1..D5) in
+`specs/tasks.md`.
+
+Releasing: from `main`, `.venv/bin/fullrelease` (or `make release`) with the `release` extras
+installed. It runs check-manifest, pyroma and `towncrier check` (against `origin/main`), writes the
+changelog from `news/`, tags and pushes; the tag's `release.yml` builds (compiling the `.mo`) and
+publishes. Branches: work on `develop`, PR to `main`.
 
 Commands (need `uv`): `make install` (Plone `PLONE_VERSION`, default 6.2.3, via mxdev), `make test`
 (or `.venv/bin/pytest tests`), `make lint` (ruff, pyroma, check-python-versions, zpretty — all must
