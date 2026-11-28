@@ -1,0 +1,28 @@
+<configure xmlns="http://namespaces.zope.org/zope">
+
+  <utility
+      name="collective.silverpoint.charts"
+      component=".charts"
+      />
+  <utility
+      name="collective.silverpoint.grounds"
+      component=".grounds"
+      />
+  <utility
+      name="collective.silverpoint.substrates"
+      component=".substrates"
+      />
+  <utility
+      name="collective.silverpoint.modes"
+      component=".modes"
+      />
+  <utility
+      name="collective.silverpoint.palettes"
+      component=".palettes"
+      />
+  <utility
+      name="collective.silverpoint.data_table"
+      component=".data_table"
+      />
+
+</configure>

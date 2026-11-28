@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<object xmlns:i18n="http://xml.zope.org/namespaces/i18n"
+        name="portal_controlpanel"
+        i18n:domain="collective.silverpoint"
+>
+  <configlet action_id="silverpoint"
+             appId="collective.silverpoint"
+             category="plone-general"
+             condition_expr=""
+             icon_expr="string:bar-chart"
+             title="Silverpoint charts"
+             url_expr="string:${portal_url}/@@silverpoint-controlpanel"
+             visible="True"
+             i18n:attributes="title"
+  >
+    <permission>Manage portal</permission>
+  </configlet>
+</object>

@@ -1,0 +1,1 @@
+The *Chart* type: silverpoint charts as Plone content, validated on save with the `silverpoint` package, a Classic UI view with the data table as its fallback, `@@silverpoint-chart` for templates, control-panel defaults, the spec in `plone.restapi`, English and Spanish. @ecrespo
